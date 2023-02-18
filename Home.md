@@ -6,7 +6,7 @@ The main source of research is dataset named 'Global Terrorism Database' from Ka
 
 What are the main conclusions of the research? The main targets of attacks are peaceful citizens and private property. The military and police are always secondary targets.
 
-![Target type plot](file:///Users/rouborgen/Desktop/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-02-19%20%D0%B2%203.00.21.png)
+![Target type plot](https://drive.google.com/file/d/1gq1K2S6uYLJE_JqraYYTAGH5WTrQUkzc/view?usp=share_link)
 
 I explored geographic patterns of terrorist activity, identified key characteristics of terrorist aims, and identified trends over time.
 
